@@ -1,6 +1,6 @@
 #Selamat Datang di Wiki BlankOn
 ---
-##Proyek BlankOn
+[##Proyek BlankOn] (https://github.com/FaiqAminuddin/wiki/wiki/Proyek-BlankOn)
   Filosofi BlankOn
 
   Sejarah BlankOn
