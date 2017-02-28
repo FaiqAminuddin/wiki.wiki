@@ -1,5 +1,3 @@
-#Proyek BlankOn
-
 Proyek BlankOn bertujuan untuk mengembangkan ekosistem baru dalam konteks perangkat lunak bebas dan terbuka. Pengembangan dilakukan dengan cara meningkatkan kecakapan sumber daya lokal sehingga mampu dan kompeten di dalam pengembangan perangkat lunak bebas dan terbuka, mulai dari yang teknis seperti pengembangan aplikasi dan distribusi Linux, hingga hal-hal non-teknis seperti kepemimpinan dan kemampuan membangun komunitas hingga solusi komersial berbasis BlankOn.
 
 Ekosistem yang diharapkan tercipta adalah kumpulan perorangan, entitas pendidikan, perusahaan, dan organisasi baik nirlaba, komersial maupun pemerintahan, yang menggunakan BlankOn sebagai landasan dalam melakukan kegiatannya. Di sini, terdapat orang-orang yang semula berjiwa konsumtif namun setelah terjun dan terlibat dalam ekosistem, menjadi orang-orang yang berjiwa produsen dan inovatif. Dalam ekosistem, orang-orang dirangsang untuk menghasilkan, apa pun bentuknya, mulai dari kode, pemikiran-pemikiran, karya seni, hingga kegiatan-kegiatan bisnis yang menguntungkan.
